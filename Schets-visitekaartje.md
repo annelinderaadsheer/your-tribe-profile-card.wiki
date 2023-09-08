@@ -13,5 +13,6 @@ Welcome to the your-tribe-profile-card wiki!
 Ik heb de hele schets aangepast, en gekozen voor een hele andere layout.
 Het idee wat je op de schets kunt zien is dat als je met de muis over mijn foto heen gaat, je bij verschillende kopjes komt met informatie over mijzelf. Hierbij wilde ik een vliegtuig emoji gebruiken die rond vliegt omdat ik hou van reizen.
 Dit is mij nog niet gelukt.
+Ik heb wel visuele hiërarchie toegepast en gespeeld met de kleur/contrast van de achtergrond en de tekst die in beeld komt.
 
 
