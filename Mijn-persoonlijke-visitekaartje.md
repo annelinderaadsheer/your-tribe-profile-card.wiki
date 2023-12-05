@@ -1,4 +1,4 @@
-# Welkom bij mijn Wiki van mijn persoonlijke visitekaartje!
+# Welkom op mijn Wiki van mijn persoonlijke visitekaartje!
 
 In deze wiki laat ik mijn werkwijze en werkproces zien. Klik hieronder op de links om de verschillende werkprocessen te zien. 
 
