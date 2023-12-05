@@ -4,7 +4,7 @@ In deze wiki laat ik mijn werkwijze en werkproces zien. Klik hieronder op de lin
 
 
 ## Menu:
-[1. Analyseren]
+1. Analyseren
 
 2. Ontwerpen 
 
