@@ -1,0 +1,13 @@
+# Welkom bij mijn Wiki van mijn persoonlijke visitekaartje!
+
+In deze wiki laat ik mijn werkwijze en werkproces zien. Klik hieronder op de links om de verschillende werkprocessen te zien. 
+
+[1. Analyseren 
+
+[2. Ontwerpen 
+
+[3. Bouwen 
+
+[4. Integreren 
+
+[5. Testen 
