@@ -6,7 +6,7 @@ In deze wiki laat ik mijn werkwijze en werkproces zien. Klik hieronder op de lin
 ## Menu:
 1. Analyseren
 
-2. Ontwerpen 
+[2. Ontwerpen](https://github.com/annelinderaadsheer/your-tribe-profile-card/wiki/Ontwerpen)
 
 3. Bouwen 
 
